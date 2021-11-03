@@ -189,7 +189,9 @@ Create a PR to merge the changes into the existing `release-v2.6` branch.
 
 An example of this PR can be found here: https://github.com/aiyengar2/charts/pull/5
 
-NOTE: Forgot to add https://github.com/aiyengar2/charts/commit/a892df1b7bd986df03927953c0673d2149430bfe to the above PR
+**NOTE: Forgot to add https://github.com/aiyengar2/charts/commit/a892df1b7bd986df03927953c0673d2149430bfe to the above PR**
+
+**NOTE: Had to fix up make template in https://github.com/aiyengar2/charts/commit/3f46d9719a34bbe63d3f414a9bd364722e9c9ff6; this change should be in this PR.**
 
 **Important: The only changes to `charts/` and `assets/` should be removing the `README.md` and no changes should affect the index.yaml. As long as this is the case, this PR should be safe to merge without any potential impact on users.**
 
@@ -464,6 +466,8 @@ Once the above step is done locally, create a PR to merge the changes into `dev-
 An example of this PR can be found here: https://github.com/aiyengar2/charts/pull/7
 
 **Note: I picked the wrong Longhorn chart in the `Ensure that the current charts are standardizable` step, which is why this PR shows the `make charts` commit changing the `index.yaml`, `release.yaml`, and chart / asset for Longhorn 1.1. This is not expected.**
+
+**Note: Had to fix up make template in https://github.com/aiyengar2/charts/commit/3f46d9719a34bbe63d3f414a9bd364722e9c9ff6; this change should be in the first release PR instead**
 
 **Important: You should ensure that CI is passing before approving / merging this PR.**
 

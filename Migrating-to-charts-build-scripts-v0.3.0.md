@@ -254,10 +254,10 @@ It is recommended not to delete `dev-v2.6-archive` entirely since commits to the
 Make a PR to the new `dev-v2.6` by running the command below (ensure that you change `REMOTE` to point to the Git remote you use to track `rancher/charts` in your local Git repository and `BRANCH` to point to the right branch, such as `dev-v2.6` for `release-v2.6`):
 
 ```bash
-curl https://raw.githubusercontent.com/rancher/charts-build-scripts/master/scripts/migration/cherry-pick-packages | REMOTE=upstream BRANCH=dev-v2.6 sh -
+curl https://raw.githubusercontent.com/rancher/charts-build-scripts/master/scripts/migration/cherry-pick-packages | REMOTE=upstream BRANCH=dev-v2.6-archive sh -
 ```
 
-This migration script will ensure that all the history from `dev-v2.6` is cherry-picked into `release-v2.6`. 
+This migration script will ensure that all the history from `dev-v2.6-archive` is cherry-picked into `release-v2.6`. 
 
 ### Redo Chart.yaml Patches
 

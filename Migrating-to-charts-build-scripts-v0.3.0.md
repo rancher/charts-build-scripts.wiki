@@ -295,6 +295,13 @@ for package in fleet fleet-agent fleet-crd; do
     cp -R packages/${package}/* new_packages/${GROUP}/${package}
 done
 
+# Harvester
+GROUP=harvester
+for package in harvester-cloud-provider harvester-csi-driver; do
+    mkdir -p new_packages/${GROUP}/${package}
+    cp -R packages/${package}/* new_packages/${GROUP}/${package}
+done
+
 # Longhorn
 GROUP=longhorn
 for package in longhorn-1.1 longhorn-1.2; do
@@ -451,7 +458,7 @@ Then run `git add -A; git commit -m "Add release.yaml based on existing packages
 
 #### Run `./bin/charts-build-scripts validate` again
 
-Run `/bin/charts-build-scripts validate` once more; ensure that it passes.
+Run `./bin/charts-build-scripts validate` once more; ensure that it passes.
 
 #### Run `./scripts/package-ci`
 

@@ -452,7 +452,7 @@ Then run `git add -A; git commit -m "make charts"`
 
 #### Run `./bin/charts-build-scripts validate`
 
-Run `/bin/charts-build-scripts validate`; **it is expected that this command should fail and a `release.yaml` should be outputted**.
+Run `./bin/charts-build-scripts validate`; **it is expected that this command should fail and a `release.yaml` should be outputted**.
 
 Then run `git add -A; git commit -m "Add release.yaml based on existing packages"`
 

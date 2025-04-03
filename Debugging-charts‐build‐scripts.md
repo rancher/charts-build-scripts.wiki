@@ -35,6 +35,6 @@ An example configuration for debugging the `charts` target is:
         },
 ```
 
-## Jetbrains
+### Jetbrains
 
 TODO : for users of jetbrains IDEs feel free to update with an example configuration here
